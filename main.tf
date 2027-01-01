@@ -3,8 +3,8 @@ provider "aws" {
 }
 
 resource "aws_instance" "dev" {
-    ami = "ami-0685bcc683d9789"
-    instance_type = "t2.micro"
+    ami = "ami-0960c2f9139091f16"
+    instance_type = "t3.micro"
     tags = {
       Name = "ravinarathod"
     }
